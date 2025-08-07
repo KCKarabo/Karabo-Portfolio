@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Karabo Mokwana Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+ <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+</head>
+<body>
+
+   <<nav class="navbar">
+  <h1>Karabo Mokwana</h1>
+  <div class="menu-toggle" onclick="toggleMenu()"></div>
+  <div class="nav-links" id="navLinks">
+    <a href="#home" class="nav-button">Home</a>
+    <a href="#projects" class="nav-button">Projects</a>
+    <a href="#skills" class="nav-button">Skills</a>
+    <a href="#certificates" class="nav-button">Certificates</a>
+    <a href="#contact" class="nav-button">Contact</a>
+  </div>
+</nav>
+  <script>
+    function toggleMenu() {
+      document.getElementById('navLinks').classList.toggle('show');
+    }
+  </script>
+
+ <!-- Header -->
+<header style="
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 2rem;
+  gap: 4rem;
+  max-width: 1200px;
+  margin: auto;
+  flex-wrap: wrap;
+">
+  <!-- Left side: Text -->
+  <div style="flex: 1; min-width: 300px;">
+    <h1 style="font-size: 2.5rem; margin-bottom: 0.5rem;">Hi, I'm Karabo Mokwana</h1>
+    <p style="font-size: 1.2rem; font-weight: 500; color: #444;">Aspiring Software Developer & AI Enthusiast</p>
+    <p style="max-width: 500px; margin: 1rem 0; line-height: 1.6;">
+      I'm a graduate of Tshwane University of Technology (TUT) with a strong passion for software development and artificial intelligence.
+      I enjoy building intelligent, responsive web applications using React, Tailwind CSS, and Python, and I’m always exploring ways to use technology to solve real-world problems.
+    </p>
+    <div>
+      <a href="Candidate CV - Karabo Mokwana.pdf" download="Karabo-Mokwana-Resume.pdf">
+        <button style="background-color: #0f766e; color: white; padding: 0.6rem 1.2rem; margin-right: 1rem; border: none; border-radius: 0.4rem; cursor: pointer;">
+          View Resume
+        </button>
+      </a>
+   <a href="Candidate CV - Karabo Mokwana.pdf" download>
+  <button style="background-color: #0f766e; color: white; padding: 0.6rem 1.2rem; border: none; border-radius: 0.4rem; cursor: pointer;">
+    Download Resume
+  </button>
+</a>
+
+
+    </div>
+  </div>
+
+  <!-- Right side: Profile picture (no circle, larger) -->
+  <div style="
+    flex: 0 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  ">
+    <img src="karabo-profile.png" alt="Karabo Mokwana Profile Picture" style="width: 300px; height: auto;" />
+  </div>
+</header>
+
+
+
+
+<!-- ABOUT Section -->
+<section id="about" style="padding: 4rem 2rem;">
+  <h2 style="font-size: 2.5rem; text-align: center; margin-bottom: 2rem;">About Me</h2>
+
+  <div style="
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    max-width: 1200px;
+    margin: auto;
+  ">
+    <img 
+      src="MyIC_Article_96425.jpg" 
+      alt="Laptop" 
+      style="width: 360px; height: 360px; object-fit: cover; border-radius: 12px; margin-left: -20px;"
+    />
+
+    <div style="max-width: 600px; text-align: left;">
+      <p style="font-size: 1.15rem; line-height: 1.8;">
+       I'm <strong>an aspiring Software Developer and AI Enthusiast</strong>, passionate about creating real-world tech solutions. 
+      I'm currently gaining hands-on experience through an internship, where I've been building strong skills in programming, problem-solving, and collaboration — with a growing focus on web development and AI.
+      I'm naturally curious and driven, and I value continuous learning and team contribution. I'm also working on improving my public speaking skills and becoming more consistent in how I structure and manage my projects.
+      I have a strong interest in user experience and purposeful innovation, and I’m committed to making a meaningful impact in the tech space.
+      </p>
+
+      <div class="badges">
+    <span>Tech Enthusiast</span>
+    <span>Problem Solver</span>
+    <span>Lifelong Learner</span>
+  </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+ <!-- SKILLS Section -->
+  <section id="skills" class="skills-section">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-category">
+        <h3>AI/ML</h3>
+        <span>Python</span>
+        <span>AIF360</span>
+        <span>Pandas</span>
+        <span>Scikit-learn</span>
+      </div>
+      <div class="skill-category">
+        <h3>Frontend</h3>
+        <span>React</span>
+        <span>Tailwind CSS</span>
+        <span>HTML5</span>
+        <span>JavaScript</span>
+      </div>
+      <div class="skill-category">
+        <h3>Backend</h3>
+        <span>Node.js</span>
+        <span>Firebase</span>
+      </div>
+      <div class="skill-category">
+        <h3>Database</h3>
+        <span>MongoDB</span>
+        <span>MySQL</span>
+      </div>
+    </div>
+  </section>
+
+<!-- PROJECTS Section -->
+  <section id="projects" class="projects-section">
+    <h2>Projects</h2>
+    <div class="projects-container">
+      <!-- Project 1 -->
+      <div class="project-card">
+        <h3>Adaptive Learning Assistant</h3>
+        <p>An AI-powered learning platform that adapts to user progress.</p>
+        <small>React · Python · MongoDB</small>
+        <div class="buttons">
+          <a href="https://adaptive-learning-assistant-three.vercel.app/" target="_blank">
+            <i class="fas fa-link"></i> View Live
+          </a>
+          <a href="https://github.com/KCKarabo/Adaptive-Learning-Assistant" target="_blank">
+            <i class="fab fa-github"></i> GitHub
+          </a>
+        </div>
+      </div>
+      <!-- Project 2 -->
+   <div class="project-card">
+      <h3>Mind Wellness Assistant</h3>
+      <p>An AI-powered mental wellness assistant that allows users to reflect, track moods, and engage through voice or journaling for emotional well-being.</p>
+      <small>React · Python · MongoDB</small>
+      <div class="buttons">
+        <a href="https://mindwellness-w4w3.vercel.app/" target="_blank">
+          <i class="fas fa-link"></i> View Live
+        </a>
+        <a href="https://github.com/KCKarabo/mindwellness" target="_blank">
+          <i class="fab fa-github"></i> GitHub
+        </a>
+      </div>
+    </div>
+     <!-- Project 3 -->
+    <div class="project-card">
+      <h3>AI Fairness Dashboard</h3>
+      <p>An A tool for assessing and visualizing bias in ML models.</p>
+      <small>React · Python · MongoDB</small>
+      <div class="buttons">
+        <a href="https://github.com/KCKarabo/Bias-Audit-Report/blob/main/gbv_bias_mitigation_aif360_updated.ipynb" target="_blank">
+          <i class="fas fa-link"></i> View Live
+        </a>
+        <a href="https://github.com/KCKarabo/Bias-Audit-Report" target="_blank">
+          <i class="fab fa-github"></i> GitHub
+        </a>
+      </div>
+    </div>
+
+    </div>
+  </section>
+
+<section id="certificates" class="certificates-section">
+  <h2> Certificates</h2>
+
+  <div class="certificate-card">
+    <h3>Artificial Intelligence on Microsoft Azure - Coursera</h3>
+    <p>Completed an introductory course on Artificial Intelligence, covering core concepts and societal impact.</p>
+    <a href="https://www.coursera.org/account/accomplishments/verify/UQ2CKQYI7BGL" target="_blank">
+      <button>🔗 View Certificate</button>
+    </a>
+  </div>
+
+  <div class="certificate-card">
+    <h3>Introduction to Responsible AI - Coursera</h3>
+    <p>Built 5 web projects while mastering HTML, CSS, and responsive layouts.</p>
+    <a href="https://www.coursera.org/account/accomplishments/verify/8JD8WYBSWHU0" target="_blank">
+      <button>🔗 View Certificate</button>
+    </a>
+  </div>
+  <div class="certificate-card">
+    <h3> Trustworthy AI: Managing Bias, Ethics, and Accountability - Coursera</h3>
+    <p>Built 5 web projects while mastering HTML, CSS, and responsive layouts.</p>
+    <a href="https://www.coursera.org/account/accomplishments/verify/SOXLEAISXEN5" target="_blank">
+      <button>🔗 View Certificate</button>
+    </a>
+  </div>
+</section>
+
+  <!-- CONTACT Section -->
+  <section id="contact" class="contact-section">
+    <h2>Contact Me</h2>
+    <p>Let's connect and collaborate!</p>
+    <div class="contact-socials">
+      <a href="mailto:karabo@example.com" title="Email" target="_blank">
+        <i class="fas fa-envelope"></i>
+      </a>
+      <a href="https://github.com/KCKarabo" title="GitHub" target="_blank">
+        <i class="fab fa-github"></i>
+      </a>
+      <a href="https://www.linkedin.com/in/karabomokwana" title="LinkedIn" target="_blank">
+        <i class="fab fa-linkedin"></i>
+      </a>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
